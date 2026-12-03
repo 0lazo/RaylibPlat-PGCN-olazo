@@ -1,11 +1,16 @@
 #include "Stairs.h"
 
-Stairs::Stairs(float x, float y, float size): Tile(x,y,size)
+Stairs::Stairs(float x, float y, float size) :
+	Tile(x, y, size)
 {
-	SetType(TileType::stairs);
+	SetType(TileType::Stairs);
+}
+
+Stairs::~Stairs()
+{
 }
 
 void Stairs::Draw() const
 {
-	DrawRectangle(position.x, position.y, size, size, PURPLE);
+	DrawRectangle(position.x, position.y, size, size, GREEN);
 }

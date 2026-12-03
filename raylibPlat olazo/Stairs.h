@@ -4,10 +4,9 @@ class Stairs :
     public Tile
 {
 private:
-
 public:
-        Stairs(float x, float y, float size);
-        ~Stairs();
-        void Draw() const override;
+    Stairs(float x, float y, float size);
+    ~Stairs();
+    void Draw() const override;
 };
 

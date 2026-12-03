@@ -1,9 +1,9 @@
 #include "Wall.h"
 
-Wall::Wall(float x, float y, float size):
-	Tile (x,y,size)
+Wall::Wall(float x, float y, float size) :
+	Tile(x, y, size)
 {
-	SetType(TileType::wall);
+	SetType(TileType::Wall);
 }
 
 Wall::~Wall()
@@ -12,5 +12,5 @@ Wall::~Wall()
 
 void Wall::Draw() const
 {
-	DrawRectangle(position.x, position.y, size, size, BLACK);
+	DrawRectangle(position.x, position.y, size, size, GRAY);
 }
