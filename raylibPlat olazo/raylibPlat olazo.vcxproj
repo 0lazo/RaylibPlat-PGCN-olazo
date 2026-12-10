@@ -124,10 +124,18 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Game.cpp" />
+    <ClCompile Include="Gold.cpp" />
     <ClCompile Include="raylibPlat olazo.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Game.h" />
+<<<<<<< Updated upstream
+=======
+    <ClInclude Include="Gold.h" />
+    <ClInclude Include="Stairs.h" />
+    <ClInclude Include="Tile.h" />
+    <ClInclude Include="Wall.h" />
+>>>>>>> Stashed changes
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

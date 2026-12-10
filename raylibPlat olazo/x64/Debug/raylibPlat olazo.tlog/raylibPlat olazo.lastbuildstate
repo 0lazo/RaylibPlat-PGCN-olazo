@@ -1,2 +1,6 @@
 PlatformToolSet=v143:VCToolArchitecture=Native64Bit:VCToolsVersion=14.44.35207:TargetPlatformVersion=10.0.26100.0:VcpkgTriplet=x64-windows:
+<<<<<<< Updated upstream
 Debug|x64|C:\Users\Alumno\source\repos\raylibPlat olazo\|
+=======
+Debug|x64|C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\|
+>>>>>>> Stashed changes

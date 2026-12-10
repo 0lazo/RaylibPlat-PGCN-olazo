@@ -1,1 +1,17 @@
+<<<<<<< Updated upstream
 ﻿  raylibPlat olazo.vcxproj -> C:\Users\Alumno\source\repos\raylibPlat olazo\x64\Debug\raylibPlat olazo.exe
+=======
+﻿  Game.cpp
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(22,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(27,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(32,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(37,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(42,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(46,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(50,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(54,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(58,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(62,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\raylibPlat olazo\Game.cpp(66,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  raylibPlat olazo.vcxproj -> C:\Users\Alumno\Documents\Github\RaylibPlat PGCN olazo\x64\Debug\raylibPlat olazo.exe
+>>>>>>> Stashed changes
