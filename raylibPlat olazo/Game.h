@@ -1,11 +1,13 @@
 #pragma once
 #include <iostream>
 #include <raylib.h>
-#include "Brick.h"
-#include "Charactrer.h"
 #include <vector>
+#include "Brick.h"
+#include "Character.h"
 #include "Wall.h"
 #include "Stairs.h"
+#include "Enemy.h"
+
 class Game
 {
 private:
@@ -15,6 +17,8 @@ private:
 	Vector2 ballPos;
 	std::vector<Tile*> map;
 	Character* player;
+	std::vector<Enemy*> enemies;
+	std::vector<Vector2> enemySpawns;
 
 public:
 	Game();
@@ -23,6 +27,5 @@ public:
 	void InitGame();
 	void Update();
 	void Draw();
-	bool IsPlaying() {return WindowShouldClose();}
+	bool IsPlaying() const { return WindowShouldClose(); }
 };
-

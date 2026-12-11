@@ -1,5 +1,5 @@
 #include "Game.h"
-#include "Charactrer.h"
+#include "Character.h"
 
 Game::Game()
 {
@@ -9,67 +9,89 @@ Game::Game()
 
 Game::~Game()
 {
+	for (Enemy* enemy : enemies)
+	{
+		delete enemy;
+	}
+	enemies.clear();
+
+	for (Tile* tile : map)
+	{
+		delete tile;
+	}
+	map.clear();
+
+	delete player;
 }
 
 void Game::InitGame()
 {
-	player = new Character({ 100, 100 }, 25);
-	//Bottom Wall
-	for (int i = 0; i < 35; i++)
+	player = new Character({ 100.0f, 100.0f }, 25.0f);
+
+	// 32 columnas x 24 filas de 25x25 px (800x600)
+	// '#' = Wall, 'B' = Brick, 'S' = Stairs, 'E' = Enemy Spawn, '.' = Vacío
+	const std::vector<std::string> levelMap = {
+		"################################",
+		"#..............................#",
+		"#..............................#",
+		"#..BBBBBBBB..S..BBBBBBBBBB.....#",
+		"#............S............E....#",
+		"#............S.................#",
+		"#....SBBBBBBBBBBBBBB.SBBBBBBBB.#",
+		"#....S...............S.........#",
+		"#....S...............S.........#",
+		"#....S...BBBBBBSBBBBBBBBBBB....#",
+		"#....S.........S...............#",
+		"#....S.........S...............#",
+		"#BBBBBBBBBBBBBBS..BBBBBBBSBB...#",
+		"#..............S.........S.....#",
+		"#..............S.........S.....#",
+		"#.....E........S...BBBBBBBBBBBB#",
+		"#..............S...............#",
+		"#..............S...............#",
+		"#..BBBBBBSBBBBBBBBB.BBBBBBBS...#",
+		"#........S.................S...#",
+		"#........S.................S...#",
+		"#........S......E..........S...#",
+		"#........S.................S...#",
+		"################################"
+	};
+
+	const float tileSize = 25.0f;
+	enemySpawns.clear();
+
+	for (size_t row = 0; row < levelMap.size(); row++)
 	{
-		map.push_back(new Wall(i * 25, 575, 25));
+		for (size_t col = 0; col < levelMap[row].size(); col++)
+		{
+			float x = static_cast<float>(col) * tileSize;
+			float y = static_cast<float>(row) * tileSize;
+			char cell = levelMap[row][col];
+
+			if (cell == '#')
+			{
+				map.push_back(new Wall(x, y, tileSize));
+			}
+			else if (cell == 'B')
+			{
+				map.push_back(new Brick(x, y, tileSize));
+			}
+			else if (cell == 'S')
+			{
+				map.push_back(new Stairs(x, y, tileSize));
+			}
+			else if (cell == 'E')
+			{
+				enemySpawns.push_back({ x, y });
+			}
+		}
 	}
-	//Left Wall
-	for (int i = 0; i < 25; i++)
+
+	for (Vector2 spawn : enemySpawns)
 	{
-		map.push_back(new Wall(0, i * 25, 25));
-	}
-	//Right Wall
-	for (int i = 0; i < 25; i++)
-	{
-		map.push_back(new Wall(775, i * 25, 25));
-	}
-	//Top Wall
-	for (int i = 0; i < 35; i++)
-	{
-		map.push_back(new Wall(i * 25, 0, 25));
-	}
-	//Bricks
-	for (int i = 1; i < 17; i++)
-	{
-		map.push_back(new Brick(i * 25, 450, 25));
-	}
-	for (int i = 18; i < 27; i++)
-	{
-		map.push_back(new Brick(i * 25, 450, 25));
-	}
-	for (int i = 15; i < 31; i++)
-	{
-		map.push_back(new Brick(i * 25, 350, 25));
-	}
-	for (int i = 1; i < 6; i++)
-	{
-		map.push_back(new Brick(i * 25, 250, 25));
-	}
-	for (int i = 7; i < 19; i++)
-	{
-		map.push_back(new Brick(i * 25, 250, 25));
-	}
-	for (int i = 1; i < 14; i++)
-	{
-		map.push_back(new Brick(i * 25, 150, 25));
-	}
-	for (int i = 15; i < 31; i++)
-	{
-		map.push_back(new Brick(i * 25, 150, 25));
-	}
-	//Stairs
-	for (int i = 0; i < 8; i++)
-	{
-		map.push_back(new Stairs(425,(i*25)+450, 25));
+		enemies.push_back(new Enemy(spawn, tileSize));
 	}
 }
-
 
 void Game::Update()
 {
@@ -77,20 +99,83 @@ void Game::Update()
 	if (IsKeyDown(KEY_LEFT)) ballPos.x -= 2;
 	if (IsKeyDown(KEY_UP)) ballPos.y -= 2;
 	if (IsKeyDown(KEY_DOWN)) ballPos.y += 2;
+
+	float dt = GetFrameTime();
+
+	if (player->IsAlive())
+	{
+		player->Update();
+		for (Tile* tile : map)
+		{
+			if (tile && tile->GetIsActive())
+			{
+				player->Collision(*tile);
+			}
+		}
+	}
+
+	Vector2 playerPos = player->GetPosition();
+	Rectangle playerRect = player->GetRect();
+
+	for (size_t i = 0; i < enemies.size(); i++)
+	{
+		enemies[i]->Update(playerPos, map, dt);
+
+		if (!enemies[i]->IsAlive())
+		{
+			enemies[i]->Respawn(enemySpawns[i]);
+			continue;
+		}
+
+		// Si el enemigo está activo (no atrapado en un hueco) y toca al jugador
+		if (player->IsAlive() && enemies[i]->GetState() != EnemyState::TrappedInPit)
+		{
+			if (CheckCollisionRecs(playerRect, enemies[i]->GetRect()))
+			{
+				player->Kill();
+			}
+		}
+	}
+
+	// Reinicio rápido al morir (por ejemplo con R o automático)
+	if (!player->IsAlive())
+	{
+		if (IsKeyPressed(KEY_R))
+		{
+			player->Respawn({ 50.0f, 75.0f });
+			for (size_t i = 0; i < enemies.size(); i++)
+			{
+				enemies[i]->Respawn(enemySpawns[i]);
+			}
+		}
+	}
 }
 
 void Game::Draw()
 {
 	BeginDrawing();
-	player->Update();
-	player->Draw();
-	for (auto i : map)
-	{
-		player->Collision(*i);
-		i->Draw();
-	}
 	ClearBackground(DARKBLUE);
-	DrawText("Ball Moving", 10, 10, 25, BLACK);
+
+	for (Tile* tile : map)
+	{
+		if (tile)
+		{
+			tile->Draw();
+		}
+	}
+
+	for (Enemy* enemy : enemies)
+	{
+		enemy->Draw();
+	}
+
 	player->Draw();
+	
+	if (!player->IsAlive())
+	{
+		DrawText("GAME OVER - Press R to Restart", 210, 280, 28, RED);
+	}
+
+	DrawText("Ball Moving", 10, 10, 25, BLACK);
 	EndDrawing();
 }

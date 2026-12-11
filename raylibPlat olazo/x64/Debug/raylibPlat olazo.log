@@ -1,14 +1,2 @@
-﻿  Game.cpp
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(20,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(25,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(30,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(35,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(40,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(44,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(48,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(52,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(56,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(60,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(64,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\raylibPlat olazo\Game.cpp(69,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
-  raylibPlat olazo.vcxproj -> C:\Users\Alumno\Documents\Github\RaylibPlat-PGCN-olazo\x64\Debug\raylibPlat olazo.exe
+﻿  Enemy.cpp
+  raylibPlat olazo.vcxproj -> C:\Users\Storn\OneDrive\Documentos\GitHub\RaylibPlat-PGCN-olazo\x64\Debug\raylibPlat olazo.exe
