@@ -7,6 +7,7 @@
 #include "Wall.h"
 #include "Stairs.h"
 #include "Enemy.h"
+#include "Gold.h"
 
 class Game
 {
@@ -19,6 +20,9 @@ private:
 	Character* player;
 	std::vector<Enemy*> enemies;
 	std::vector<Vector2> enemySpawns;
+	std::vector<Gold*> golds;
+	const int totalGold = 10;
+	int collectedGold = 0;
 
 public:
 	Game();
