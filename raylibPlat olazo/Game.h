@@ -1,14 +1,11 @@
 #pragma once
 #include <raylib.h>
-<<<<<<< Updated upstream
-=======
 #include "Brick.h"
 #include "Charactrer.h"
 #include <vector>
 #include "Wall.h"
 #include "Stairs.h"
 #include "Gold.h"
->>>>>>> Stashed changes
 class Game
 {
 private:

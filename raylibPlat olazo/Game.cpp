@@ -1,10 +1,7 @@
 #include "Game.h"
-<<<<<<< Updated upstream
-=======
 #include "Charactrer.h"
 #include <cstdlib>
 #include <ctime>
->>>>>>> Stashed changes
 
 Game::Game()
 {
@@ -18,9 +15,8 @@ Game::~Game()
 
 void Game::InitGame()
 {
-<<<<<<< Updated upstream
     ballPos = { (float)screenWidth / 2, (float)screenHeight / 2 };
-=======
+
 	player = new Character({ 100, 100 }, 25);
 	//Bottom Wall
 	for (int i = 0; i < 35; i++)
@@ -100,7 +96,7 @@ void Game::InitGame()
 			golds.push_back(new Gold(x, 567));
 		}
 	}
->>>>>>> Stashed changes
+
 }
 
 void Game::Update()
@@ -116,21 +112,18 @@ void Game::Draw()
 {
 	BeginDrawing();
 	ClearBackground(DARKBLUE);
-<<<<<<< Updated upstream
 	DrawText("Ball Moving", 10, 10, 25, BLACK);
 	DrawCircleV(ballPos, 50, RED);
-=======
+
 
 	player->Update();
 
-	// Draw map and check collisions
 	for (auto i : map)
 	{
 		player->Collision(*i);
 		i->Draw();
 	}
 
-	// Check gold collection
 	for (auto gold : golds)
 	{
 		if (!gold->IsCollected() &&
@@ -141,26 +134,22 @@ void Game::Draw()
 		}
 	}
 
-	// Draw gold
 	for (auto gold : golds)
 	{
 		gold->Draw();
 	}
 
-	// Draw player
 	player->Draw();
 
-	// Gold counter
+	// Contador de oro 
 	DrawText(TextFormat("Gold: %d / %d", collectedGold, totalGold),
 		10, 10, 25, GOLD);
 
-	// Victory message
 	if (collectedGold >= totalGold)
 	{
 		DrawText("YOU WIN!", 300, 250, 50, GREEN);
 	}
 
->>>>>>> Stashed changes
 	EndDrawing();
 }
 
