@@ -1,14 +1,42 @@
 #include "Gold.h"
 
-Gold::Gold(float x, float y, float size)
+Gold::Gold(float x, float y)
 {
+    position = { x, y };
+    radius = 8.0f;
+    collected = false;
 }
 
-Gold::~Gold()
+void Gold::Draw()
 {
+    if (!collected)
+    {
+        DrawCircleV(position, radius, GOLD);
+        DrawCircleLines(
+            position.x,
+            position.y,
+            radius,
+            BROWN
+        );
+    }
 }
 
-Rectangle Gold::GetGoldCollider()
+Rectangle Gold::GetCollider() const
 {
-	return Rectangle();
+    return {
+        position.x - radius,
+        position.y - radius,
+        radius * 2,
+        radius * 2
+    };
+}
+
+bool Gold::IsCollected() const
+{
+    return collected;
+}
+
+void Gold::Collect()
+{
+    collected = true;
 }
