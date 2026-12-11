@@ -27,10 +27,10 @@ public:
 	void Update(float DT);
 	virtual void Draw() const = 0;
 
-	TileType GetType() { return type; }
+	TileType GetType() const { return type; }
 	void SetIsActive(bool active) { isActive = active; }
-	bool GetIsActive() { return isActive; }
-	Rectangle GetBoxCollider() { return boxCollider; }
-	Vector2 GetPosition() { return position; }
+	bool GetIsActive() const { return isActive; }
+	Rectangle GetBoxCollider() const { return boxCollider; }
+	Vector2 GetPosition() const { return position; }
 };
 
