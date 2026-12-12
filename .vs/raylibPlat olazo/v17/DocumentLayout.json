@@ -3,36 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\USERS\\ALUMNO\\DOCUMENTS\\BD\\RAYLIBPLAT-PGCN-OLAZO\\RAYLIBPLAT OLAZO\\CHARACTER.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:RAYLIBPLAT OLAZO\\CHARACTER.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Tile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Tile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Gold.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Gold.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Stairs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Stairs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Tile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Tile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Stairs.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Stairs.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Stairs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Stairs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\raylibPlat olazo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -41,22 +61,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Wall.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Wall.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Tile.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -73,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Wall.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Wall.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Stairs.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{931B6DC6-A1D9-469A-BB03-FB412B87E843}|raylibPlat olazo\\raylibPlat olazo.vcxproj|solutionrelative:raylibPlat olazo\\Stairs.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,24 +86,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 209,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Player.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Player.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Player.cpp",
               "ToolTip": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Player.cpp",
               "RelativeToolTip": "raylibPlat olazo\\Player.cpp",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC8AAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-12T02:54:12.825Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "raylibPlat olazo.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\raylibPlat olazo.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\raylibPlat olazo.cpp",
@@ -111,12 +111,11 @@
               "RelativeToolTip": "raylibPlat olazo\\raylibPlat olazo.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-09T15:23:32.499Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-09T15:23:32.499Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 2,
               "Title": "Enemy.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Enemy.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Enemy.cpp",
@@ -129,33 +128,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Game.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Game.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Game.cpp",
               "ToolTip": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Game.cpp",
               "RelativeToolTip": "raylibPlat olazo\\Game.cpp",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAAAB8AAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAvwIMAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-09T15:23:29.2Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Character.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Character.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Character.cpp",
               "ToolTip": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Character.cpp",
               "RelativeToolTip": "raylibPlat olazo\\Character.cpp",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEkAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-11T10:28:05.316Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "Wall.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Wall.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Wall.cpp",
@@ -163,8 +162,7 @@
               "RelativeToolTip": "raylibPlat olazo\\Wall.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-12T15:43:17.087Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T15:43:17.087Z"
             },
             {
               "$type": "Document",
@@ -181,7 +179,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Gold.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Gold.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Gold.cpp",
@@ -194,7 +192,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
               "Title": "Stairs.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Stairs.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Stairs.cpp",
@@ -202,18 +200,17 @@
               "RelativeToolTip": "raylibPlat olazo\\Stairs.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-12T16:01:11.921Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T16:01:11.921Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "Tile.cpp",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Tile.cpp",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Tile.cpp",
               "ToolTip": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Tile.cpp",
               "RelativeToolTip": "raylibPlat olazo\\Tile.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-09T15:44:43.346Z",
               "EditorCaption": ""
@@ -226,7 +223,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "Gold.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Gold.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Gold.h",
@@ -234,38 +231,37 @@
               "RelativeToolTip": "raylibPlat olazo\\Gold.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-11T20:01:57.683Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T20:01:57.683Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Character.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Character.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Character.h",
               "ToolTip": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Character.h",
               "RelativeToolTip": "raylibPlat olazo\\Character.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-11T10:15:40.812Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 7,
               "Title": "Enemy.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Enemy.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Enemy.h",
               "ToolTip": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Enemy.h",
               "RelativeToolTip": "raylibPlat olazo\\Enemy.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-11T10:07:57.439Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 11,
               "Title": "Stairs.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Stairs.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Stairs.h",
@@ -273,24 +269,25 @@
               "RelativeToolTip": "raylibPlat olazo\\Stairs.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-12T16:01:10.646Z"
+              "WhenOpened": "2026-11-12T16:01:10.646Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "Game.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Game.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Game.h",
               "ToolTip": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Game.h",
               "RelativeToolTip": "raylibPlat olazo\\Game.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-09T15:59:58.363Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "Wall.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Wall.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Wall.h",
@@ -302,7 +299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Tile.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Tile.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Tile.h",
@@ -310,12 +307,11 @@
               "RelativeToolTip": "raylibPlat olazo\\Tile.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-09T15:36:21.981Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-09T15:36:21.981Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Brick.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Brick.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Brick.h",
@@ -323,18 +319,17 @@
               "RelativeToolTip": "raylibPlat olazo\\Brick.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-12T15:15:47.194Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-12T15:15:47.194Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 10,
               "Title": "Player.h",
               "DocumentMoniker": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Player.h",
               "RelativeDocumentMoniker": "raylibPlat olazo\\Player.h",
               "ToolTip": "C:\\Users\\Alumno\\Documents\\BD\\RaylibPlat-PGCN-olazo\\raylibPlat olazo\\Player.h",
               "RelativeToolTip": "raylibPlat olazo\\Player.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-12T02:34:59.836Z",
               "EditorCaption": ""

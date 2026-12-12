@@ -8,5 +8,6 @@ private:
 public:
     Player(Vector2 pos, float s);
     ~Player();
+    void Update();
 };
 

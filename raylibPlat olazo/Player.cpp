@@ -29,26 +29,24 @@ void Character::Update()
 	{
 		velocity.x = 0;
 	}
-	if (onStairs)
-	{
 
-		if (onStairs && IsKeyDown(KEY_W))
-		{
-			velocity.y = -moveSpeed;
-		}
-		if (IsKeyReleased(KEY_W))
-		{
-			velocity.y = 0;
-		}
-		if (onStairs && IsKeyDown(KEY_S))
-		{
-			velocity.y = moveSpeed;
-		}
-		if (IsKeyReleased(KEY_S))
-		{
-			velocity.y = 0;
-		}
+	if (onStairs && IsKeyDown(KEY_W))
+	{
+		velocity.y = -moveSpeed;
 	}
+	if (IsKeyReleased(KEY_W))
+	{
+		velocity.y = 0;
+	}
+	if (onStairs && IsKeyDown(KEY_S))
+	{
+		velocity.y = moveSpeed;
+	}
+	if (IsKeyReleased(KEY_S))
+	{
+		velocity.y = 0;
+	}
+
 	position.y += velocity.y;
 	position.x += velocity.x;
 }

@@ -129,7 +129,29 @@ void Game::InitGame()
 
 void Game::Update()
 {
-	float dt = GetFrameTime();
+	float posX = roundf(player->GetPosition().x / 25) * 25;
+	float posY = roundf(player->GetPosition().y / 25) * 25;
+	for (auto i : map)
+	{
+		i->Update(deltaTime);
+	}
+	if (IsKeyDown(KEY_Q))
+	{
+		//int r = rand() % map.size();//cambiar el random, esto hace para que desaparesca el los cuadros 
+		for (auto i : map)
+			if (i->GetType() == TileType::Brick && i->GetPosition().y == posY + 25 && i->GetPosition().x == posX - 25)
+			{
+				i->SetIsActive(false);
+			}
+	}
+	if (IsKeyDown(KEY_E))
+	{
+		for (auto i : map)
+			if (i->GetType() == TileType::Brick && i->GetPosition().y == posY + 25 && i->GetPosition().x == posX + 25)
+			{
+				i->SetIsActive(false);
+			}
+	}
 
 	if (player->IsAlive())
 	{
@@ -166,7 +188,7 @@ void Game::Update()
 
 	for (size_t i = 0; i < enemies.size(); i++)
 	{
-		enemies[i]->Update(playerPos, map, dt);
+		enemies[i]->Update(playerPos, map, deltaTime);
 
 		if (!enemies[i]->IsAlive())
 		{
@@ -202,6 +224,7 @@ void Game::Draw()
 {
 	BeginDrawing();
 	ClearBackground(DARKBLUE);
+	player->OffStairs();
 
 	for (Tile* tile : map)
 	{

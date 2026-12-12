@@ -14,6 +14,7 @@ class Game
 {
 private:
 	bool playing = true;
+	float deltaTime;
 	const int screenWidth = 800;
 	const int screenHeight = 600;
 	Vector2 ballPos;
