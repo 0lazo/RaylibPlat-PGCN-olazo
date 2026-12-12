@@ -58,10 +58,10 @@ void Game::InitGame()
 		"#..............S...............#",
 		"#..............S...............#",
 		"#..BBBBBBSBBBBBBBBB.BBBBBBBS...#",
-		"#..........................S...#",
-		"#..........................S...#",
-		"#..........................S...#",
-		"#..........................S...#",
+		"#........S.................S...#",
+		"#........S.................S...#",
+		"#........S.................S...#",
+		"#BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB#",
 		"################################"
 	};
 
@@ -122,18 +122,13 @@ void Game::InitGame()
 
 		if (validPosition)
 		{
-			golds.push_back(new Gold(x, 562.5f));
+			golds.push_back(new Gold(x, 562.5f-25));
 		}
 	}
 }
 
 void Game::Update()
 {
-	if (IsKeyDown(KEY_RIGHT)) ballPos.x += 2;
-	if (IsKeyDown(KEY_LEFT)) ballPos.x -= 2;
-	if (IsKeyDown(KEY_UP)) ballPos.y -= 2;
-	if (IsKeyDown(KEY_DOWN)) ballPos.y += 2;
-
 	float dt = GetFrameTime();
 
 	if (player->IsAlive())

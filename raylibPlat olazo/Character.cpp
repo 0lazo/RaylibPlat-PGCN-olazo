@@ -9,35 +9,9 @@ Character::~Character()
 {
 }
 
-void Character::Update()
+void Character::OffStairs()
 {
-	velocity.y += gravity;
-	if (IsKeyDown(KEY_A))
-	{
-		velocity.x = -moveSpeed;
-		if (position.x < 30)
-		{
-			position.x = 30;
-		}
-	}
-	else if (IsKeyReleased(KEY_A))
-	{
-		velocity.x = 0;
-	}
-	if (IsKeyDown(KEY_D))
-	{
-		velocity.x = moveSpeed;
-		if (position.x > 745)
-		{
-			position.x = 745;
-		}
-	}
-	else if (IsKeyReleased(KEY_D))
-	{
-		velocity.x = 0;
-	}
-	position.y += velocity.y;
-	position.x += velocity.x;
+	!onStairs;
 }
 
 void Character::Draw()
@@ -48,10 +22,56 @@ void Character::Draw()
 void Character::Collision(Tile& t)
 {
 	Rectangle player = { position.x, position.y, size, size };
-	if (CheckCollisionRecs(player, t.GetBoxCollider()))
+	switch (t.GetType())
 	{
-		position.y = t.GetPosition().y - 25;
-		velocity.y = 0;
-		isGrounded = true;
+	case TileType::Brick:
+		if (t.GetIsActive())
+		{
+			if (CheckCollisionRecs(player, t.GetBoxCollider()))
+			{
+				if (velocity.y > 0)
+				{
+					position.y = t.GetPosition().y - 25;
+					velocity.y = 0;
+					isGrounded = true;
+				}
+				else
+				{
+					if (velocity.x < 0)
+					{
+						position.x = t.GetPosition().x + 25;
+						velocity.x = 0;
+					}
+					if (velocity.x > 0)
+					{
+						position.x = t.GetPosition().x - 25;
+						velocity.x = 0;
+					}
+				}
+			}
+		}
+		break;
+	case TileType::Wall:
+		if (t.GetIsActive())
+		{
+			if (CheckCollisionRecs(player, t.GetBoxCollider()))
+			{
+				if (velocity.x > 0)
+				{
+					position.x = t.GetPosition().x - 25;
+					velocity.x = 0;
+				}
+				if (velocity.x < 0)
+				{
+					position.x = t.GetPosition().x + 25;
+					velocity.x = 0;
+				}
+			}
+		}
+		break;
+	case TileType::Stairs:
+		if (CheckCollisionRecs(player, t.GetBoxCollider()))
+			onStairs = true;
+		break;
 	}
 }

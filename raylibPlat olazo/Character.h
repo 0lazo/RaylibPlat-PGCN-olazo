@@ -5,6 +5,7 @@
 class Character
 {
 private:
+protected:
 	Vector2 position;
 	Vector2 spawnPosition;
 	Vector2 velocity = { 0,0 };
@@ -14,7 +15,7 @@ private:
 	float size;
 	bool isGrounded = false;
 	bool isAlive = true;
-
+	bool onStairs = false;
 public:
 	Character(Vector2 pos, float s);
 	~Character();
@@ -27,6 +28,7 @@ public:
 	Rectangle GetRect() const { return { position.x, position.y, size, size }; }
 	bool IsAlive() const { return isAlive; }
 	void Kill() { isAlive = false; }
+	void OffStairs();
 	void Respawn(Vector2 pos)
 	{
 		position = pos;

@@ -3,6 +3,7 @@
 #include <raylib.h>
 #include <vector>
 #include "Brick.h"
+#include "Tile.h"
 #include "Character.h"
 #include "Wall.h"
 #include "Stairs.h"
